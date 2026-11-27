@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #FFFDF9;
+    color: #18181B;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Tactile soft neo-brutalist sticker utilities */
+.sticker-card {
+  border: 1.5px solid #18181B;
+  box-shadow: 4px 4px 0px #18181B;
+}
+
+.sticker-card-sm {
+  border: 1.5px solid #18181B;
+  box-shadow: 3px 3px 0px #18181B;
+}
+
+.sticker-btn {
+  border: 1.5px solid #18181B;
+  box-shadow: 3px 3px 0px #18181B;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease;
+}
+
+.sticker-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #18181B;
+}
+
+.sticker-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #18181B;
+}
+
+/* Light WhatsApp chat wallpaper pattern */
+.wa-light-chat {
+  background-color: #EFEAE2;
+  background-image: radial-gradient(rgba(24, 24, 27, 0.06) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Subtle dot canvas for page background */
+.cream-dots {
+  background-color: #FFFDF9;
+  background-image: radial-gradient(rgba(24, 24, 27, 0.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Range input styling */
+input[type='range'] {
+  accent-color: #FF5A5F;
+}
+
+/* Waveform animation for audio playback/recording */
+@keyframes wave-bounce {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.wave-bar {
+  transform-origin: center;
+  animation: wave-bounce 1s ease-in-out infinite;
+}
