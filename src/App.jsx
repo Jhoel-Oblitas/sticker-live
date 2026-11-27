@@ -222,19 +222,8 @@ export default function App() {
     document.body.removeChild(a);
   };
 
-  const handleSendToGroup = async () => {
-    if (result?.mp4File && navigator.canShare && navigator.canShare({ files: [result.mp4File] })) {
-      try {
-        await navigator.share({
-          files: [result.mp4File],
-          title: 'Mi Sticker con Audio',
-          text: `Mira el sticker con audio que creé. Únete al grupo: ${APP_CONFIG.whatsappGroupUrl}`,
-        });
-        return;
-      } catch (err) {
-        if (err?.name === 'AbortError') return;
-      }
-    }
+  const handleSendToGroup = () => {
+    handleDownload();
     setModalSendGuide(true);
     setQrModalOpen(true);
   };
